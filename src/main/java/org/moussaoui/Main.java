@@ -5,6 +5,8 @@ import obs.Observer;
 import obs.ObserverImpl1;
 import obs.ObserverImpl2;
 
+import java.awt.*;
+
 //TIP To <b>Run</b> code, press <shortcut actionId="Run"/> or
 // click the <icon src="AllIcons.Actions.Execute"/> icon in the gutter.
 public class Main {
@@ -35,7 +37,7 @@ public class Main {
         observable.setState(100);
 
 
-
+        Button button = new Button("Ok");
 
 
 
